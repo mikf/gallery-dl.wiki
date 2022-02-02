@@ -1,1 +1,0 @@
-https://github.com/mikf/gallery-dl/blob/4c651f62528b9e6d3ef9f84ed563eca257a83ed6/docs/gallery-dl-example.conf#L31-L53
