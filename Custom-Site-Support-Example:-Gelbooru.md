@@ -1,3 +1,5 @@
+### Example configuration file: Gelbooru_v01 and Gelbooru_v02
+
 ```JSON
 {
     "extractor":
