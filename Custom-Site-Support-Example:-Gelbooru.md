@@ -31,41 +31,37 @@
 
         "gelbooru_v02":
         {
-            "tbib":
+            "tbib": {"root": "https://tbib.org"},
+            "tag":
             {
-                "root": "https://tbib.org",
-
-                "tag":
-                {
-                    "directory": {
-                        "locals().get('bkey')": ["Other Boorus", "TBIB", "Tags", "{bkey}", "{ckey}", "{search_tags}"],
-                        ""                    : ["Other Boorus", "TBIB", "Tags", "_Unsorted", "{search_tags}"]
-                    }
-                },
-                "pool":
-                {
-                    "directory": {
-                        "locals().get('bkey')": ["Other Boorus", "TBIB", "Pools", "{bkey}", "{ckey}", "{pool}"],
-                        ""                    : ["Other Boorus", "TBIB", "Pools", "_Unsorted", "{pool}"]
-                    }
-                },
-                "favorite":
-                {
-                    "directory": {
-                        "locals().get('bkey')": ["Other Boorus", "TBIB", "Favorites", "{bkey}", "{ckey}", "{favorite_id}"],
-                        ""                    : ["Other Boorus", "TBIB", "Favorites", "_Unsorted", "{favorite_id}"]
-                    }
-                },
-                "post":
-                {
-                    "directory": ["Other Boorus", "TBIB", "Posts"]
-                },
-                "archive": "~/gallery-dl/custom-archive-file-for-TBIB.db",
-                "filename": "{id}_{md5}.{extension}",
-                "sleep-request": [0, 1.2],
-                "username": "YourUsernameHere",
-                "password": "YourPasswordHere"
-            }
+                "directory": {
+                    "locals().get('bkey')": ["Other Boorus", "TBIB", "Tags", "{bkey}", "{ckey}", "{search_tags}"],
+                    ""                    : ["Other Boorus", "TBIB", "Tags", "_Unsorted", "{search_tags}"]
+                }
+            },
+            "pool":
+            {
+                "directory": {
+                    "locals().get('bkey')": ["Other Boorus", "TBIB", "Pools", "{bkey}", "{ckey}", "{pool}"],
+                    ""                    : ["Other Boorus", "TBIB", "Pools", "_Unsorted", "{pool}"]
+                }
+            },
+            "favorite":
+            {
+                "directory": {
+                    "locals().get('bkey')": ["Other Boorus", "TBIB", "Favorites", "{bkey}", "{ckey}", "{favorite_id}"],
+                    ""                    : ["Other Boorus", "TBIB", "Favorites", "_Unsorted", "{favorite_id}"]
+                }
+            },
+            "post":
+            {
+                "directory": ["Other Boorus", "TBIB", "Posts"]
+            },
+            "archive": "~/gallery-dl/custom-archive-file-for-gelbooru_v02_instances.db",
+            "filename": "{id}_{md5}.{extension}",
+            "sleep-request": [0, 1.2],
+            "username": "YourUsernameHere",
+            "password": "YourPasswordHere"
         }
     },
 
