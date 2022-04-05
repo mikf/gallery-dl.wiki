@@ -12,7 +12,7 @@ Configuration files for gallery-dl use a JSON-based file format.
 * Online tools to validate a JSON text: too many to list all, probably. But some examples:
   - https://www.jslint.com/
 
-#######The options of gallery-dl can be specified on multiple levels of the
+######The options of gallery-dl can be specified on multiple levels of the
 configuration tree:
 
 ### And here is how it's supposed to look
