@@ -1,5 +1,7 @@
 ## Basic structure of the gallery-dl configuration file
 
+Configuration files for gallery-dl use a JSON-based file format.
+
 ### First steps
 * If you're not familiar with it: [Configuration file introduction](https://github.com/mikf/gallery-dl#configuration) from gallery-dl's official *README*.
 * Handling a JSON file: The [JSON](https://www.json.org/json-en.html) format is actually very simple. 
@@ -10,9 +12,14 @@
 * Online tools to validate a JSON text: too many to list all, probably. But some examples:
   - https://www.jslint.com/
 
-### Layout of the configuration file
+<p>The options of gallery-dl can be specified on multiple levels of the
+configuration tree:</p>
 
-##### Including some basic options
+### And here is how it's supposed to look
+
+##### Empty
+
+##### All Sections, including some basic options
 
 ```JSON
 {
