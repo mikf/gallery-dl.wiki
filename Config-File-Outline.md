@@ -12,6 +12,6 @@
 
 ### Example Configurations
 
-#### Basic
+##### Basic
 
 ***
