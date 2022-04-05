@@ -12,10 +12,23 @@ Configuration files for gallery-dl use a JSON-based file format.
 * Online tools to validate a JSON text: too many to list all, probably. But some examples:
   - https://www.jslint.com/
 
-###### The options of gallery-dl can be specified on multiple levels of the
-configuration tree:
+##### The options of gallery-dl can be specified on multiple levels of the configuration tree:
 
-### And here is how it's supposed to look
+<table>
+<tbody valign="top">
+<tr><td>Base level:</td>
+<td><code>extractor.&lt;option-name&gt;</code></td>
+</tr>
+<tr><td>Category level:</td>
+<td><code>extractor.&lt;category&gt;.&lt;option-name&gt;</code></td>
+</tr>
+<tr><td>Subcategory level:</td>
+<td><code>extractor.&lt;category&gt;.&lt;subcategory&gt;.&lt;option-name&gt;</code></td>
+</tr>
+</tbody>
+</table>
+
+### Some Examples to demonstrate the layout of a config file
 
 ##### Empty
 
