@@ -12,22 +12,6 @@ Configuration files for gallery-dl use a JSON-based file format.
 * Online tools to validate a JSON text: Too many to list all, probably. But some examples:
   - https://www.jslint.com/
 
-##### The options of gallery-dl can be specified on multiple levels of the configuration tree:
-
-<table>
-<tbody valign="top">
-<tr><td>Base level:</td>
-<td><code>extractor.&lt;option-name&gt;</code></td>
-</tr>
-<tr><td>Category level:</td>
-<td><code>extractor.&lt;category&gt;.&lt;option-name&gt;</code></td>
-</tr>
-<tr><td>Subcategory level:</td>
-<td><code>extractor.&lt;category&gt;.&lt;subcategory&gt;.&lt;option-name&gt;</code></td>
-</tr>
-</tbody>
-</table>
-
 ### Some Examples to demonstrate the layout of a config file
 
 ##### Empty config file, just showing the different sections
@@ -126,5 +110,20 @@ Configuration files for gallery-dl use a JSON-based file format.
 - ["keywords-default"](https://github.com/mikf/gallery-dl/blob/master/docs/configuration.rst#extractorkeywords-default)
 - ["path-restrict"](https://github.com/mikf/gallery-dl/blob/master/docs/configuration.rst#extractorpath-restrict)
 
+##### The options of gallery-dl can be specified on multiple levels of the configuration tree:
+
+<table>
+<tbody valign="top">
+<tr><td>Base level:</td>
+<td><code>extractor.&lt;option-name&gt;</code></td>
+</tr>
+<tr><td>Category level:</td>
+<td><code>extractor.&lt;category&gt;.&lt;option-name&gt;</code></td>
+</tr>
+<tr><td>Subcategory level:</td>
+<td><code>extractor.&lt;category&gt;.&lt;subcategory&gt;.&lt;option-name&gt;</code></td>
+</tr>
+</tbody>
+</table>
 
 ***
