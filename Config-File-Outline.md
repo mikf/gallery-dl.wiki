@@ -4,8 +4,9 @@
 * If you're not familiar with it: [Configuration file introduction](https://github.com/mikf/gallery-dl#configuration) from gallery-dl's official *README*.
 * Handling a JSON file: The [JSON](https://www.json.org/json-en.html) format is actually very simple. 
   - Every somewhat decent [text editor](https://en.wikipedia.org/wiki/List_of_text_editors), no matter your operating system, should be able to handle it. You don't need explicit support for JSON, but having JSON syntax highlighting etc. definitely helps a lot.
-* "My local text editor sucks!": There is an online (in-browser) version of the cross-platform editor VS Code: https://vscode.dev/  
-Simply open a new file there (Main Menu (upper left corner), select *File* > *New File*), and set the Language Mode to JSON (Click on the field in the lower right corner, that says *Plain Text* by default, to change this), et voilà, you are ready to go!
+* "My local text editor sucks!": There is an online (in-browser) version of the cross-platform editor VS Code.
+  - https://vscode.dev/  
+  - Simply open a new file there (Main Menu (upper left corner), select *File* > *New File*), and set the Language Mode to JSON (Click on the field in the lower right corner, that says *Plain Text* by default, to change this), et voilà, you are ready to go!
 * Online tools to validate a JSON text: too many to list all, probably.
   - https://www.jslint.com/
 ***
