@@ -7,6 +7,11 @@
 * "My local text editor sucks!": There is an online (in-browser) version of the cross-platform editor VS Code.
   - https://vscode.dev/  
   - Simply open a new file there (Main Menu (upper left corner), select *File* > *New File*), and set the Language Mode to JSON (Click on the field in the lower right corner, that says *Plain Text* by default, to change this), et voilà, you are ready to go!
-* Online tools to validate a JSON text: too many to list all, probably.
+* Online tools to validate a JSON text: too many to list all, probably. But some examples:
   - https://www.jslint.com/
+
+### Example Configurations
+
+#### Basic
+
 ***
