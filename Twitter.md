@@ -2,7 +2,7 @@
 
 ### Requirements
 - Your own Twitter account.  
-    Yes, seriously.
+    <small>Yes, seriously.</small>
 
 
 
