@@ -10,8 +10,68 @@
 * Online tools to validate a JSON text: too many to list all, probably. But some examples:
   - https://www.jslint.com/
 
-### Example Configurations
+### Layout of the configuration file
 
-##### Basic
+##### Including some basic options
+
+```JSON
+{
+    "extractor":
+    {
+        "base-directory": "~/gallery-dl/",
+        "archive": "~/gallery-dl/archive.sqlite3",
+
+        "keywords": {"bkey": "", "ckey": ""},
+        "keywords-default": "",
+
+        "path-restrict": {
+            "\\": "⧹",
+            "/" : "⧸",
+            "|" : "￨",
+            ":" : "꞉",
+            "*" : "∗",
+            "?" : "？",
+            "\"": "″",
+            "<" : "﹤",
+            ">" : "﹥"
+        },
+
+        "postprocessors": [
+            {
+                "name": "metadata",
+                "mode": "tags",
+                "whitelist": ["danbooru", "moebooru", "sankaku"]
+            }
+        ],
+
+
+
+
+        "#": "All Extractor settings belong here"
+
+
+
+
+
+    },
+
+    "downloader":
+    {
+
+    },
+
+    "output":
+    {
+
+    },
+
+    "postprocessor":
+    {
+
+    }
+
+}
+```
+
 
 ***
