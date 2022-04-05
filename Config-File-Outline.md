@@ -1,4 +1,4 @@
-## Basic structure of the gallery-dl configuration file
+## The structure of the gallery-dl configuration file
 
 Configuration files for gallery-dl use a JSON-based file format.
 
@@ -92,6 +92,13 @@ Configuration files for gallery-dl use a JSON-based file format.
 
 }
 ```
+##### Explanations for the options listed above:
+
+- ["base-directory"](https://github.com/mikf/gallery-dl/blob/master/docs/configuration.rst#extractorbase-directory)
+- ["archive"](https://github.com/mikf/gallery-dl/blob/master/docs/configuration.rst#extractorarchive)
+- ["keywords"](https://github.com/mikf/gallery-dl/blob/master/docs/configuration.rst#extractorkeywords)
+- ["keywords-default"](https://github.com/mikf/gallery-dl/blob/master/docs/configuration.rst#extractorkeywords-default)
+- ["path-restrict"](https://github.com/mikf/gallery-dl/blob/master/docs/configuration.rst#extractorpath-restrict)
 
 
 ***
