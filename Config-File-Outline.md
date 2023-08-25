@@ -8,7 +8,8 @@ Configuration files for gallery-dl use a JSON-based file format.
   - Every somewhat decent [text editor](https://en.wikipedia.org/wiki/List_of_text_editors), no matter your operating system, should be able to handle it. You don't need explicit support for JSON, but having JSON syntax highlighting etc. definitely helps a lot.
 * "My local text editor sucks!": There is an online (in-browser) version of the cross-platform editor VS Code.
   - https://vscode.dev/  
-  - Simply open a new file there (Main Menu (upper left corner), select *File* > *New File*), and set the Language Mode to JSON (Click on the field in the lower right corner, that says *Plain Text* by default, to change this), et voilà, you are ready to go!
+  - Simply open a new file there (Main Menu (upper left corner), select *File* > *New File*; or use the *New Text File* button in Explorer View, right next to *OPEN EDITORS*), if you paste some JSON text into the editor it should automatically detect it and set the Language Mode accordingly.
+    - If not: Set the Language Mode to JSON by hand: Either click on the field in the lower right corner, that says *Plain Text* by default to change this, *OR* use the command menu (Ctrl+Shift+P), choose *Change Language Mode* (should be right at the top, usually. If not, simply type "lang"), confirm with *Enter*, choose JSON, confirm with *Enter* again, et voilà, you are ready to go!
 * Online tools to validate a JSON text: Too many to list all, probably. But some examples:
   - https://www.jslint.com/
 
