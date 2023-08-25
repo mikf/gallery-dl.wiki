@@ -17,7 +17,7 @@ Configuration files for gallery-dl use a JSON-based file format.
 
 ### Examples to demonstrate the layout of a config file
 
-##### Empty config file, just showing the different sections
+##### Empty config file, just showing the different sections (the top level sections)
 
 ```JSON
 {
@@ -45,14 +45,14 @@ Configuration files for gallery-dl use a JSON-based file format.
 ```
 
 
-##### All Sections, including some basic options
+##### All Sections again, including some options as an example
 
 ```JSON
 {
     "extractor":
     {
-        "base-directory": "~/gallery-dl/",
-        "archive": "~/gallery-dl/archive.sqlite3",
+        "base-directory": "~/Downloads/All",
+        "archive": "~/gallery-dl/archive/gallery-dl_archive_global.sqlite3",
 
         "keywords": {"bkey": "", "ckey": ""},
         "keywords-default": "",
@@ -77,30 +77,152 @@ Configuration files for gallery-dl use a JSON-based file format.
             }
         ],
 
+        "#_comment_1": "All settings for an extractor belong here!",
+        "#_comment_2": "Site-specific! Set in their own object, like this, for example:",
+        "twitter":
+        {
+            "user":
+            {
+                "directory": {
+                    "retweet_id": ["Twitter", "Timelines", "{user[name]}", "RT"],
+                    "quote_id"  : ["Twitter", "Timelines", "{user[name]}", "QT"],
+                    ""          : ["Twitter", "Timelines", "{user[name]}"]
+                },
+                "filename": "{author[name]!t:R.//}{date:%Y-%m-%d}.{tweet_id}.{filename!t:R.//}{count:?.//>04}.{extension}"
+            },
 
+            "tweet":
+            {
+                "directory": {
+                    "locals().get('bkey')": ["Twitter", "Tweets", "{bkey}"],
+                    ""                    : ["Twitter", "Tweets", "Unsorted"]
+                },
+                "filename": "{author[name]}{date:%Y-%m-%d}.{tweet_id}.{filename}{count:?.//>04}.{extension}",
+                "conversations": true,
+                "replies": "self",
+                "expand": true,
+                "postprocessors": ["modtime", "twitter-thread"]
+            },
 
+            "archive-prefix": "",
+            "archive": "~/gallery-dl/archive/gallery-dl_archive_twitter.db",
 
-        "#": "All Extractor settings belong here"
+            "include": ["timeline", "media"],
+            "postprocessors": ["nonpicsort"],
 
+            "sleep": [0.2, 0.8],
+            "sleep-request": [0.2, 0.8],
 
+            "cookies": {
+                "auth_token": "<your token here>"
+            }
+        },
 
-
-
+        "ytdl":
+        {
+            "module": "yt_dlp",
+            "forward-cookies": true,
+            "raw-options": {
+                "no_color": true,
+                "verbose": false,
+                "quiet": false
+            },
+            "format": "bv*+ba/b"
+        }
     },
 
     "downloader":
     {
+        "progress": 32.0,
+        "retries": 12,
+        "timeout": 32.0,
+        "part": true,
+
+        "http":
+        {
+            "rate": null,
+            "verify": true
+        },
+
+        "ytdl":
+        {
+            "module": "yt_dlp",
+            "forward-cookies": true,
+            "logging": true
+        }
 
     },
 
     "output":
     {
+        "mode": "color",
+        "ansi": true,
+        "progress": true,
+
+        "log": {
+            "level": "info",
+            "format-date": "%Y-%m-%dT%H:%M:%S",
+            "format": {
+                "debug"  : "\u001b[0;37mDebug  :  {name} -> {message}\u001b[0m",
+                "info"   : "\u001b[1;37mInfo   :  {name} -> {message}\u001b[0m",
+                "warning": "\u001b[1;33mWarning:  {name} -> {message} {extractor.url:?[/]/}\u001b[0m",
+                "error"  : "\u001b[1;31mError  :  {name} -> {message} {extractor.url:?[/]/}\u001b[0m"
+            }
+        },
+
+        "logfile": {
+            "path": "~/gallery-dl/logs/gallery-dl.log.txt",
+            "mode": "a",
+            "format": {
+                "debug"  : "[{asctime}][{levelname}] {message}",
+                "info"   : "[{asctime}][{levelname}] {message}",
+                "warning": "[{asctime}][{levelname}] {message} [Source URL: {extractor.url}]",
+                "error"  : "[{asctime}][{levelname}] {message} [Source URL: {extractor.url}]"
+            },
+            "format-date": "%Y-%m-%dT%H:%M:%S",
+            "level": "info"
+        },
+
+        "unsupportedfile": {
+            "path": "~/gallery-dl/logs/gallery-dl.unsupported.txt",
+            "mode": "a",
+            "format": "[{asctime}] {message}",
+            "format-date": "%Y-%m-%dT%H:%M:%S"
+        }
 
     },
 
     "postprocessor":
     {
+        "nonpicsort":
+        {
+            "name": "classify",
+            "mapping":
+            {
+                "Clips"    : ["mp4", "mkv", "webm", "flv", "ogv", "wmv", "avi", "mpg", "mpeg", "3gp", "vob", "ts"],
+                "Archives" : ["zip", "rar", "7z", "tar", "gz", "bz2", "ace", "xz", "lz"]
+            }
+        },
 
+        "modtime":
+        {
+            "name": "mtime",
+            "event": "post"
+        },
+
+        "twitter-thread":
+        {
+            "name": "metadata",
+            "event": "post",
+            "mtime": true,
+            "mode": "custom",
+            "content-format": "\fT ~/gallery-dl/config/twitter-thread.html",
+            "filename": "Twitter__{author[name]}__{date:%Y.%m.%d}__{retweet_id|tweet_id}.html",
+            "directory": "Thread",
+            "archive-format": "{tweet_id}_{retweet_id}_{num}",
+            "archive-prefix": "",
+            "archive": "~/gallery-dl/archive/gallery-dl_archive_twitter_metadata.db"
+        }
     }
 
 }
@@ -112,8 +234,25 @@ Configuration files for gallery-dl use a JSON-based file format.
 - ["keywords"](https://github.com/mikf/gallery-dl/blob/master/docs/configuration.rst#extractorkeywords)
 - ["keywords-default"](https://github.com/mikf/gallery-dl/blob/master/docs/configuration.rst#extractorkeywords-default)
 - ["path-restrict"](https://github.com/mikf/gallery-dl/blob/master/docs/configuration.rst#extractorpath-restrict)
+- ... *[wip]*
 
-##### The options of gallery-dl can be specified on multiple levels of the configuration tree:
+###### What the example above is intended to demonstrate:
+
+- Using config settings in the top level sections `"extractor"`, `"downloader"`, `"output"`, `"postprocessor"`
+- Options for *both* the `ytdl` extractor and the `ytdl` downloader - which is not the same thing.
+  - The difference, in a gist, is basically just:
+    - Site *is not* supported by gallery-dl itself&nbsp;: Uses `extractor.ytdl`
+    - Site *is* supported by gallery-dl itself&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : Uses `downloader.ytdl`
+- The three different locations to set up a post-processor
+  1. JSON array (`"postprocessors": [ {...}, {...} ]`) directly at the *Base level*: `"extractor.postprocessors: [ {...}, {...} ]"` 
+      - Always used, but respecting [post-processor options](https://github.com/mikf/gallery-dl/blob/master/docs/configuration.rst#postprocessor-configuration) like `"whitelist"` and `"blacklist"`
+  2. Site-specific post-processor, JSON array (`"postprocessors": [ {...}, {...} ]`) at the *Category level*: `"extractor.twitter.postprocessors: [ {...}, {...} ]"`
+  3. The post-processor block (`"postprocessor": { }`) at the *Top level*: Note that you have to bind every post-processor object herein to a custom name. 
+      - Every post-processor can then be referenced by their name in the JSON array at the *Category level* (The example for `"twitter"` above shows this by referencing three different post-processor configurations)
+- Using a permanent logfile and unsupported URL file with some customizations
+
+
+##### Options of gallery-dl can be specified on multiple levels of the configuration tree:
 
 <table>
 <tbody valign="top">
