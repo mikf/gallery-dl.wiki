@@ -239,7 +239,7 @@ Configuration files for gallery-dl use a JSON-based file format.
 ###### What the example above is intended to demonstrate:
 
 - Using config settings in the top level sections `"extractor"`, `"downloader"`, `"output"`, `"postprocessor"`
-- Options for *both* the `ytdl` extractor and the `ytdl` downloader - which is not the same thing.
+- Options for *both* the `ytdl` extractor and the `ytdl` downloader - which is not the same thing
   - The difference, in a gist, is basically just:
     - Site *is not* supported by gallery-dl itself&nbsp;: Uses `extractor.ytdl`
     - Site *is* supported by gallery-dl itself&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : Uses `downloader.ytdl`
