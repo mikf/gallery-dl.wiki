@@ -10,7 +10,9 @@ Configuration files for gallery-dl use a JSON-based file format.
   - https://vscode.dev/  
   - Simply open a new file there (Main Menu (upper left corner), select *File* > *New File*; or use the *New Text File* button in Explorer View, right next to *OPEN EDITORS*), if you paste some JSON text into the editor it should automatically detect it and set the Language Mode accordingly.
     - If not: Set the Language Mode to JSON by hand: Either click on the field in the lower right corner, that says *Plain Text* by default to change this, *OR* use the command menu (Ctrl+Shift+P), choose *Change Language Mode* (should be right at the top, usually. If not, simply type "lang"), confirm with *Enter*, choose JSON, confirm with *Enter* again, et voilà, you are ready to go!
-* Online tools to validate a JSON text: Too many to list all, probably. But some examples:
+  - VSCode in JSON mode will automatically detect all syntax issues and problems, making the creation of a valid JSON config file very easy!
+* Alternatively, use the more complicated way and check your config with online tools to validate a JSON text: Too many to list all, probably. But some examples:
+  - https://jsonlint.com/
   - https://www.jslint.com/
 
 ### Examples to demonstrate the layout of a config file
