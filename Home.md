@@ -1,6 +1,7 @@
 # Welcome to the gallery-dl wiki!
 
-Not much to see at the moment 😄 
+## Documentation 
+* [gallery-dl Configuration](https://gdl-org.github.io/docs/configuration.html) (cf. [#5059](https://github.com/mikf/gallery-dl/issues/5059))
 
 ## Basics
 * [Anatomy of the config file](https://github.com/mikf/gallery-dl/wiki/config-file-outline)
@@ -10,7 +11,7 @@ Not much to see at the moment 😄
 * [Custom Sites](https://github.com/mikf/gallery-dl/wiki/Custom-Site-Support)
 
 ## Download Statistics
-Can be seen here: https://jessedp.github.io/github-release-stats/?username=mikf&repository=gallery-dl
+* [jessedp.github.io/github-release-stats](https://jessedp.github.io/github-release-stats/?username=mikf&repository=gallery-dl)
 
 
 ***
