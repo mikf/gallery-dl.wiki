@@ -9,9 +9,6 @@
 * [Configuration](https://github.com/mikf/gallery-dl/wiki/Configuration)
 * [Authentication](https://github.com/mikf/gallery-dl/wiki/Authentication)
 
-## Basics
-* [Anatomy of the config file](https://github.com/mikf/gallery-dl/wiki/config-file-outline)
-
 ## Examples
 * [Twitter](https://github.com/mikf/gallery-dl/wiki/Twitter)
 * [Custom Sites](https://github.com/mikf/gallery-dl/wiki/Custom-Site-Support)
