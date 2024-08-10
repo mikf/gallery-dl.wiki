@@ -7,6 +7,7 @@
 * [Installation](https://github.com/mikf/gallery-dl/wiki/Installation)
 * [Usage](https://github.com/mikf/gallery-dl/wiki/Usage)
 * [Configuration](https://github.com/mikf/gallery-dl/wiki/Configuration)
+* [Authentication](https://github.com/mikf/gallery-dl/wiki/Authentication)
 
 ## Basics
 * [Anatomy of the config file](https://github.com/mikf/gallery-dl/wiki/config-file-outline)
