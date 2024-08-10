@@ -1,4 +1,6 @@
 - [Wiki Home](https://github.com/mikf/gallery-dl/wiki)
+- [Installation](https://github.com/mikf/gallery-dl/wiki/Installation)
+- [Configuration](https://gdl-org.github.io/docs/configuration.html)
 - Common Sites: How-To
   - [Twitter](https://github.com/mikf/gallery-dl/wiki/Twitter)
 - [Custom Site Support](https://github.com/mikf/gallery-dl/wiki/Custom-Site-Support)
