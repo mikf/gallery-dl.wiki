@@ -5,6 +5,7 @@
 ## Documentation 
 * [Dependencies](https://github.com/mikf/gallery-dl/wiki/Dependencies)
 * [Installation](https://github.com/mikf/gallery-dl/wiki/Installation)
+* [Usage](https://github.com/mikf/gallery-dl/wiki/Usage)
 * [gallery-dl Configuration](https://gdl-org.github.io/docs/configuration.html) (cf. [#5059](https://github.com/mikf/gallery-dl/issues/5059))
 
 ## Basics
