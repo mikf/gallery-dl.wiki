@@ -50,7 +50,8 @@ You may want to add some logging to your script. Here is an example of how to do
 
 
 
-Discussion on this topic:
-`https://github.com/mikf/gallery-dl/issues/5521
-https://github.com/mikf/gallery-dl/issues/642
-`
+Previous discussions on this topic:
+> ```
+> https://github.com/mikf/gallery-dl/issues/5521  
+> https://github.com/mikf/gallery-dl/issues/642
+>```
