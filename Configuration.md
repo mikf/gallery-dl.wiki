@@ -32,3 +32,7 @@ Linux, macOS, etc.:
 When run as [executable](https://github.com/mikf/gallery-dl?tab=readme-ov-file#standalone-executable), *gallery-dl* will also look for a `gallery-dl.conf` file in the same directory as said executable.
 
 It is possible to use more than one configuration file at a time. In this case, any values from files after the first will get merged into the already loaded settings and potentially override previous ones.
+
+## More Reading
+
+Still having trouble understanding the configuration file? [Here's a more detailed breakdown](https://github.com/mikf/gallery-dl/wiki/config-file-outline) that walks through some examples. 
