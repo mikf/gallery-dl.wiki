@@ -22,7 +22,7 @@ To run a test, simply invoke your favorite test runner, or execute a test file d
 
 ## Embedding 
 
-From another Python script, you can call gallery-dl as a module (or library) to download your files easily. 
+From another Python script, you can call gallery-dl as a module (or library). 
 
 >```python
 > from gallery_dl import config, job
