@@ -2,21 +2,25 @@
 
 Some extractors require you to provide valid login credentials in the form of a username & password pair. This is necessary for `nijie` and optional for `aryion`, `danbooru`, `e621`, `exhentai`, `idolcomplex`, `imgbb`, `inkbunny`, `mangadex`, `mangoxo`, `pillowfort`, `sankaku`, `subscribestar`, `tapas`, `tsumino`, `twitter`, and `zerochan`.
 
-You can set the necessary information in your [configuration file](https://github.com/mikf/gallery-dl?tab=readme-ov-file#configuration)
+You can set the necessary information in your [configuration file](https://github.com/mikf/gallery-dl/wiki/Configuration).
 
-{
-    "extractor": {
-        "twitter": {
-            "username": "<username>",
-            "password": "<password>"
-        }
-    }
-}
+>```JSON
+> {
+>     "extractor": {
+>         "twitter": {
+>             "username": "<username>",
+>             "password": "<password>"
+>         }
+>     }
+> }
+>```
 
-or you can provide them directly via the -u/--username and -p/--password or via the -o/--option command-line options
+or you can provide them directly via the `-u/--username` and `-p/--password` or via the `-o/--option` command-line options
 
-gallery-dl -u "<username>" -p "<password>" "URL"
-gallery-dl -o "username=<username>" -o "password=<password>" "URL"
+>```bash
+> gallery-dl -u "<username>" -p "<password>" "URL"
+> gallery-dl -o "username=<username>" -o "password=<password>" "URL"
+>```
 
 [Cookies](https://github.com/mikf/gallery-dl?tab=readme-ov-file#id24)
 
