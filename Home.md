@@ -16,8 +16,8 @@
 ## Download Statistics
 * [jessedp.github.io/github-release-stats](https://jessedp.github.io/github-release-stats/?username=mikf&repository=gallery-dl)
 
-## Using as a Python Library
-* [Embedding gallery-dl in another program](https://github.com/mikf/gallery-dl/wiki/Embedding-gallery%E2%80%90dl-from-another-Python-script)  
-To use gallery-dl as part of another python script. 
+## Developer Instructions
+* [Developer Instructions](https://github.com/mikf/gallery-dl/wiki/Developer-Instructions)  
+To contribute to *gallery-dl* or use as part of another script or program. 
 
 ***
