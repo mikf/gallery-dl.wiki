@@ -1,6 +1,7 @@
 # Welcome to the gallery-dl wiki!
 
 ## Documentation 
+* [Installation](https://github.com/mikf/gallery-dl/wiki/Installation)
 * [gallery-dl Configuration](https://gdl-org.github.io/docs/configuration.html) (cf. [#5059](https://github.com/mikf/gallery-dl/issues/5059))
 
 ## Basics
