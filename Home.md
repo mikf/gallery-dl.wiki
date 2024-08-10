@@ -9,9 +9,11 @@
 * [Configuration](https://github.com/mikf/gallery-dl/wiki/Configuration)
 * [Authentication](https://github.com/mikf/gallery-dl/wiki/Authentication)
 
-## Examples
-* [Twitter](https://github.com/mikf/gallery-dl/wiki/Twitter)
-* [Custom Sites](https://github.com/mikf/gallery-dl/wiki/Custom-Site-Support)
+## Detailed Usage
+All of the sites listed in the [Supported Sites](https://github.com/mikf/gallery-dl/blob/master/docs/supportedsites.md) list work out of the box using the [Basic Usage](https://github.com/mikf/gallery-dl/wiki/Usage) instructions. 
+
+* [Twitter](https://github.com/mikf/gallery-dl/wiki/Twitter) - Twitter-specific details
+* [Custom Sites](https://github.com/mikf/gallery-dl/wiki/Custom-Site-Support) - Some sites can leverage existing *gallery-dl* extractors. See here for details and examples. 
 
 ## Download Statistics
 * [jessedp.github.io/github-release-stats](https://jessedp.github.io/github-release-stats/?username=mikf&repository=gallery-dl)
