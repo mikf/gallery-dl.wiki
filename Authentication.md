@@ -1,6 +1,6 @@
-[Username & Password](https://github.com/mikf/gallery-dl?tab=readme-ov-file#id23)
+## Username & Password
 
-Some extractors require you to provide valid login credentials in the form of a username & password pair. This is necessary for nijie and optional for aryion, danbooru, e621, exhentai, idolcomplex, imgbb, inkbunny, mangadex, mangoxo, pillowfort, sankaku, subscribestar, tapas, tsumino, twitter, and zerochan.
+Some extractors require you to provide valid login credentials in the form of a username & password pair. This is necessary for `nijie` and optional for `aryion`, `danbooru`, `e621`, `exhentai`, `idolcomplex`, `imgbb`, `inkbunny`, `mangadex`, `mangoxo`, `pillowfort`, `sankaku`, `subscribestar`, `tapas`, `tsumino`, `twitter`, and `zerochan`.
 
 You can set the necessary information in your [configuration file](https://github.com/mikf/gallery-dl?tab=readme-ov-file#configuration)
 
