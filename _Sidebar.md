@@ -1,7 +1,7 @@
 [Wiki Home](https://github.com/mikf/gallery-dl/wiki)
 - [Dependencies](https://github.com/mikf/gallery-dl/wiki/Dependencies)
 - [Installation](https://github.com/mikf/gallery-dl/wiki/Installation)
-- [Usage](https://github.com/mikf/gallery-dl/wiki/Usage)
+- [Basic Usage](https://github.com/mikf/gallery-dl/wiki/Usage)
 - [Configuration](https://github.com/mikf/gallery-dl/wiki/Configuration)
 - [Authentication](https://github.com/mikf/gallery-dl/wiki/Authentication)
 - Common Sites: How-To
