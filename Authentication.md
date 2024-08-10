@@ -22,56 +22,63 @@ or you can provide them directly via the `-u/--username` and `-p/--password` or 
 > gallery-dl -o "username=<username>" -o "password=<password>" "URL"
 >```
 
-[Cookies](https://github.com/mikf/gallery-dl?tab=readme-ov-file#id24)
+## Cookies
 
-For sites where login with username & password is not possible due to CAPTCHA or similar, or has not been implemented yet, you can use the cookies from a browser login session and input them into gallery-dl.
+For sites where login with username & password is not possible due to CAPTCHA or similar, or has not been implemented yet, you can use the cookies from a browser login session and input them into *gallery-dl*.
 
 This can be done via the [cookies](https://gdl-org.github.io/docs/configuration.html#extractor-cookies) option in your configuration file by specifying
-
-    the path to a Mozilla/Netscape format cookies.txt file exported by a browser addon
+- the path to a Mozilla/Netscape format cookies.txt file exported by a browser addon
     (e.g. [Get cookies.txt LOCALLY](https://chrome.google.com/webstore/detail/get-cookiestxt-locally/cclelndahbckbenkjhflpdbgdldlbecc) for Chrome, [Export Cookies](https://addons.mozilla.org/en-US/firefox/addon/export-cookies-txt/) for Firefox)
-    a list of name-value pairs gathered from your browser's web developer tools
+- a list of name-value pairs gathered from your browser's web developer tools
     (in [Chrome](https://developers.google.com/web/tools/chrome-devtools/storage/cookies), in [Firefox](https://developer.mozilla.org/en-US/docs/Tools/Storage_Inspector))
-    the name of a browser to extract cookies from
+- the name of a browser to extract cookies from
     (supported browsers are Chromium-based ones, Firefox, and Safari)
 
 For example:
 
-{
-    "extractor": {
-        "instagram": {
-            "cookies": "$HOME/path/to/cookies.txt"
-        },
-        "patreon": {
-            "cookies": {
-                "session_id": "K1T57EKu19TR49C51CDjOJoXNQLF7VbdVOiBrC9ye0a"
-            }
-        },
-        "twitter": {
-            "cookies": ["firefox"]
-        }
-    }
-}
+>```JSON
+> {
+>     "extractor": {
+>         "instagram": {
+>             "cookies": "$HOME/path/to/cookies.txt"
+>         },
+>         "patreon": {
+>             "cookies": {
+>                 "session_id": "K1T57EKu19TR49C51CDjOJoXNQLF7VbdVOiBrC9ye0a"
+>             }
+>         },
+>         "twitter": {
+>             "cookies": ["firefox"]
+>         }
+>     }
+> }
+>```
 
-You can also specify a cookies.txt file with the --cookies command-line option
-or a browser to extract cookies from with --cookies-from-browser:
 
-gallery-dl --cookies "$HOME/path/to/cookies.txt" "URL"
-gallery-dl --cookies-from-browser firefox "URL"
+You can also specify a cookies.txt file with the `--cookies` command-line option or a browser to extract cookies from with `--cookies-from-browser`:
 
-[OAuth](https://github.com/mikf/gallery-dl?tab=readme-ov-file#id25)
+>```bash
+> gallery-dl --cookies "$HOME/path/to/cookies.txt" "URL"
+> gallery-dl --cookies-from-browser firefox "URL"
+>```
 
-gallery-dl supports user authentication via [OAuth](https://en.wikipedia.org/wiki/OAuth) for some extractors. This is necessary for pixiv and optional for deviantart, flickr, reddit, smugmug, tumblr, and mastodon instances.
+## OAuth
 
-Linking your account to gallery-dl grants it the ability to issue requests on your account's behalf and enables it to access resources which would otherwise be unavailable to a public user.
+*gallery-dl* supports user authentication via [OAuth](https://en.wikipedia.org/wiki/OAuth) for some extractors. This is necessary for `pixiv` and optional for `deviantart`, `flickr`, `reddit`, `smugmug`, `tumblr`, and `mastodon` instances.
 
-To do so, start by invoking it with oauth:<sitename> as an argument. For example:
+Linking your account to *gallery-dl* grants it the ability to issue requests on your account's behalf and enables it to access resources which would otherwise be unavailable to a public user.
 
-gallery-dl oauth:flickr
+To do so, start by invoking it with 1oauth:<sitename>1 as an argument. For example:
 
-You will be sent to the site's authorization page and asked to grant read access to gallery-dl. Authorize it and you will be shown one or more "tokens", which should be added to your configuration file.
+>```bash
+> gallery-dl oauth:flickr
+>```
 
-To authenticate with a mastodon instance, run gallery-dl with oauth:mastodon:<instance> as argument. For example:
+You will be sent to the site's authorization page and asked to grant read access to *gallery-dl*. Authorize it and you will be shown one or more "tokens", which should be added to your configuration file.
 
-gallery-dl oauth:mastodon:pawoo.net
-gallery-dl oauth:mastodon:https://mastodon.social/
+To authenticate with a `mastodon` instance, run *gallery-dl* with `oauth:mastodon:<instance>` as argument. For example:
+
+>```bash
+> gallery-dl oauth:mastodon:pawoo.net
+> gallery-dl oauth:mastodon:https://mastodon.social/
+>
