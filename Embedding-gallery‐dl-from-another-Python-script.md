@@ -14,6 +14,40 @@ From another Python script, you can call gallery-dl to download your files easil
 >     job.DownloadJob(url).run()
 > ```
 
+Of course, you'll want to configure your various options available in the [Configuration options](https://github.com/mikf/gallery-dl/blob/master/docs/gallery-dl-example.conf). Here are some examples of settings that you can configure using config.set:
+
+>```python
+> config.set(('extractor',), "archive", '~/.gallery-dl/archive.sql')
+> config.set(('extractor',), "base-directory", '~/downloads')
+> config.set(('extractor', 'deviantart'), "image-range", '1-10')
+> config.set(('extractor', 'deviantart'), "flat", False)
+> config.set(('extractor', 'deviantart'), "metadata", True)
+> config.set(
+>     ('extractor',),
+>     'postprocessors',
+>     [
+>         {
+>             "name": "metadata",
+>             "mode": "json",
+>         }
+>     ]
+> )
+> ```
+
+You may want to add some logging to your script. Here is an example of how to do that:
+
+>```python
+> import logging
+> from gallery_dl import output
+>
+> # initialze logging and setup logging handler to stderr
+> output.initialize_logging(logging.INFO)
+> # apply config options to stderr handler and create file handler
+> output.configure_logging(logging.INFO)
+> # create unsupported-file handler
+> output.setup_logging_handler("unsupportedfile", fmt="{message}")
+> ```
+
 
 
 Discussion on this topic:
