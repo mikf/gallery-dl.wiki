@@ -2,4 +2,5 @@
 - Common Sites: How-To
   - [Twitter](https://github.com/mikf/gallery-dl/wiki/Twitter)
 - Custom Site Support
+  - [Custom Site Support Overview](https://github.com/mikf/gallery-dl/wiki/Custom-Site-Support-%E2%80%90-HowTo)
   - [Gelbooru Instances](https://github.com/mikf/gallery-dl/wiki/Custom-Site-Support-Example:-Gelbooru)
