@@ -3,6 +3,7 @@
 *gallery-dl* is a command-line program to download image galleries and collections from several image hosting sites (see [Supported Sites](https://github.com/mikf/gallery-dl/blob/master/docs/supportedsites.md)). It is a cross-platform tool with many [configuration options](https://gdl-org.github.io/docs/configuration.html) and powerful [filenaming capabilities](https://gdl-org.github.io/docs/formatting.html).
 
 ## Documentation 
+* [Dependencies](https://github.com/mikf/gallery-dl/wiki/Dependencies)
 * [Installation](https://github.com/mikf/gallery-dl/wiki/Installation)
 * [gallery-dl Configuration](https://gdl-org.github.io/docs/configuration.html) (cf. [#5059](https://github.com/mikf/gallery-dl/issues/5059))
 
