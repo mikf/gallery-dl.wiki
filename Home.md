@@ -15,11 +15,14 @@ All of the sites listed in the [Supported Sites](https://github.com/mikf/gallery
 * [Twitter](https://github.com/mikf/gallery-dl/wiki/Twitter) - Twitter-specific details
 * [Custom Sites](https://github.com/mikf/gallery-dl/wiki/Custom-Site-Support) - Some sites can leverage existing *gallery-dl* extractors. See here for details and examples. 
 
-## Download Statistics
-* [jessedp.github.io/github-release-stats](https://jessedp.github.io/github-release-stats/?username=mikf&repository=gallery-dl)
+## FAQs
+[Frequently Asked Questions](https://github.com/mikf/gallery-dl/wiki/Frequently-Asked-Questions)
 
 ## Developer Instructions
 * [Developer Instructions](https://github.com/mikf/gallery-dl/wiki/Developer-Instructions)  
 To contribute to *gallery-dl* or use as part of another script or program. 
+
+## Download Statistics
+* [jessedp.github.io/github-release-stats](https://jessedp.github.io/github-release-stats/?username=mikf&repository=gallery-dl)
 
 ***
