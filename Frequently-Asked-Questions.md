@@ -12,7 +12,7 @@ It can keep track of which files you have downloaded so you can "watch" an album
 This is not the right tool for torrenting or private trackers. 
 
 
-## Does it support <this one site I use> or can you add it?
+## Does it support *this one site I use* or can you add it?
 
 Today, gallery-dl supports hundreds of sites! All of the sites listed in the [Supported Sites](https://github.com/mikf/gallery-dl/blob/master/docs/supportedsites.md) list work out of the box using the [Basic Usage](https://github.com/mikf/gallery-dl/wiki/Usage) instructions.
 
