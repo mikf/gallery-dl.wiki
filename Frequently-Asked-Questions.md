@@ -14,13 +14,17 @@ This is not the right tool for torrenting or private trackers.
 
 ## Does it support *this one site I use* or can you add it?
 
-Today, gallery-dl supports hundreds of sites! All of the sites listed in the [Supported Sites](https://github.com/mikf/gallery-dl/blob/master/docs/supportedsites.md) list work out of the box using the [Basic Usage](https://github.com/mikf/gallery-dl/wiki/Usage) instructions.
+Today, gallery-dl supports hundreds of sites! 
 
-If your site is similar to other sites, you can do a custom configuration to add your site. See the [Custom Site Support](https://github.com/mikf/gallery-dl/wiki/Custom-Site-Support-%E2%80%90-HowTo) page for details. 
+1. Check the [Supported Sites](https://github.com/mikf/gallery-dl/blob/master/docs/supportedsites.md) list, as these work out of the box using the [Basic Usage](https://github.com/mikf/gallery-dl/wiki/Usage) instructions.
 
-You can also develop your own extractor! If you have a moderate level of Python experience, we are creating instructions to walk you through how to setup your own. We love to have new sites added. 
+2. If your site is similar to other sites, you can do a custom configuration to add your site. See the [Custom Site Support](https://github.com/mikf/gallery-dl/wiki/Custom-Site-Support-%E2%80%90-HowTo) page for details. 
 
-As a last resort, you can [post an issue](https://github.com/mikf/gallery-dl/issues) asking for your site to be supported. As we are a volunteer community, these take a while to get to. Please search the issues list to see if your site has already been posted to prevent duplicating requests. 
+3. You can also develop your own extractor! If you have a moderate level of Python experience, we are creating instructions to walk you through how to setup your own. We love to have new sites added. 
+
+4. Check the [issues page](https://github.com/mikf/gallery-dl/issues) by searching to see if someone else has requested the site. If so, leave a thumbs up so we know you support their request. 
+
+5. As a last resort, you can [post a new issue](https://github.com/mikf/gallery-dl/issues) asking for your site to be supported. As we are a volunteer community, these take a while to get to. 
 
 
 ## Can it monitor for changes to files?
