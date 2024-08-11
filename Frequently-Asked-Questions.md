@@ -37,10 +37,12 @@ No. It downloads files and albums from the URLs you provide, and saves them in a
 
 This isn't uncommon. Websites change how they work, and gallery-dl needs to be manually updated to keep on top of those changes. 
 
-For starters, you should upgrade to make sure you are running the latest version. You can do this with `pip -U gallery-dl`, a `git fetch`, or your distribution's upgrade mechanism. 
+1. For starters, you should upgrade to make sure you are running the latest version. You can do this with `pip -U gallery-dl`, a `git fetch`, or your distribution's upgrade mechanism. 
 
-If that doesn't work, check the [issues page](https://github.com/mikf/gallery-dl/issues) to see if it's been reported. If it has been, use the thumbs-up emoji to cast a vote of support for that issue. 
+2. Run *gallery-dl* with a `-v` option for verbose output. Read the logs and see if there's an explanation. Many times a website will have an outage, or may block your IP address. Sorry, there's not much we can do if their website is down or you can't get to it. 
 
-If it hasn't been reported, post an issue. Include a clear description of the issue, when it started, and the log results of running *gallery-dl* with a `-v` option for verbose output. 
+3. If that doesn't work, check the [issues page](https://github.com/mikf/gallery-dl/issues) to see if it's been reported. If it has been, use the thumbs-up emoji to cast a vote of support for that issue. 
+
+4. If it still doesn't work, the site works OK, and it hasn't been reported, post a new issue. Include a clear description of the issue, when it started, and the log results of running *gallery-dl* with a `-v` option for verbose output. 
 
 
