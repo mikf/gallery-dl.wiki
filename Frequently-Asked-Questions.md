@@ -37,7 +37,7 @@ No. It downloads files and albums from the URLs you provide, and saves them in a
 
 This isn't uncommon. Websites change how they work, and gallery-dl needs to be manually updated to keep on top of those changes. 
 
-For starters, you should upgrade to make sure you are running the latest version. You can do this with `pip -U gallery-dl', a `git fetch`, or your distribution's upgrade mechanism. 
+For starters, you should upgrade to make sure you are running the latest version. You can do this with `pip -U gallery-dl`, a `git fetch`, or your distribution's upgrade mechanism. 
 
 If that doesn't work, check the [issues page](https://github.com/mikf/gallery-dl/issues) to see if it's been reported. If it has been, use the thumbs-up emoji to cast a vote of support for that issue. 
 
