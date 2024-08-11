@@ -1,0 +1,23 @@
+
+## Is this tool right for me?
+
+*Gallery-dl* is not for everybody or every situation.
+ 
+It is a command-line tool that requires you to install Python, read and understand mildly technical documentation, edit configuration files, and do a little tinkering to get it to work. 
+
+It is excellent at downloading files from supported sites. Generally that means images, videos, comics, and manga, but not strictly. It is not a viewer or file manager; you will need another tool for that. 
+
+It can keep track of which files you have downloaded so you can "watch" an album or user and don't need to download duplicate files. But it does not do that automatically; you need to know how to script and schedule it, or run it manually. 
+
+This is not the right tool for torrenting or private trackers. 
+
+
+## Does it support <this one site I use> or can you add it?
+
+Today, gallery-dl supports hundreds of sites! All of the sites listed in the [Supported Sites](https://github.com/mikf/gallery-dl/blob/master/docs/supportedsites.md) list work out of the box using the [Basic Usage](https://github.com/mikf/gallery-dl/wiki/Usage) instructions.
+
+If your site is similar to other sites, you can do a custom configuration to add your site. See the [Custom Site Support](https://github.com/mikf/gallery-dl/wiki/Custom-Site-Support-%E2%80%90-HowTo) page for details. 
+
+You can also develop your own extractor! If you have a moderate level of Python experience, we are creating instructions to walk you through how to setup your own. We love to have new sites added. 
+
+As a last resort, you can [post an issue](https://github.com/mikf/gallery-dl/issues) asking for your site to be supported. As we are a volunteer community, these take a while to get to. Please search the issues list to see if your site has already been posted to prevent duplicating requests. 
