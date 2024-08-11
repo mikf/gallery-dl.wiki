@@ -21,3 +21,15 @@ If your site is similar to other sites, you can do a custom configuration to add
 You can also develop your own extractor! If you have a moderate level of Python experience, we are creating instructions to walk you through how to setup your own. We love to have new sites added. 
 
 As a last resort, you can [post an issue](https://github.com/mikf/gallery-dl/issues) asking for your site to be supported. As we are a volunteer community, these take a while to get to. Please search the issues list to see if your site has already been posted to prevent duplicating requests. 
+
+
+## Can it monitor for changes to files?
+
+In general, no. *gallery-dl* downloads files based on their name. It does not recognize updated modification dates or different file versions. If you downloaded a file from one URL and have configured it to `"skip":true`, then it will not attempt to download another file at the same URL. 
+
+
+## Can it detect or remove duplicate files?
+
+No. It downloads files and albums from the URLs you provide, and saves them in a folder structure based on the site it was downloaded from. (Save location can be configured, but this is it's default action.) It does not recognize the files or take action for duplicate or similar files. 
+
+
