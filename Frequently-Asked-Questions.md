@@ -33,3 +33,14 @@ In general, no. *gallery-dl* downloads files based on their name. It does not re
 No. It downloads files and albums from the URLs you provide, and saves them in a folder structure based on the site it was downloaded from. (Save location can be configured, but this is it's default action.) It does not recognize the files or take action for duplicate or similar files. 
 
 
+## I've used *gallery-dl* for a while. One of my sites suddenly stopped working or is having problems. What should I do?
+
+This isn't uncommon. Websites change how they work, and gallery-dl needs to be manually updated to keep on top of those changes. 
+
+For starters, you should upgrade to make sure you are running the latest version. You can do this with `pip -U gallery-dl', a `git fetch`, or your distribution's upgrade mechanism. 
+
+If that doesn't work, check the [issues page](https://github.com/mikf/gallery-dl/issues) to see if it's been reported. If it has been, use the thumbs-up emoji to cast a vote of support for that issue. 
+
+If it hasn't been reported, post an issue. Include a clear description of the issue, when it started, and the log results of running *gallery-dl* with a `-v` option for verbose output. 
+
+
