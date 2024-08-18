@@ -41,7 +41,7 @@ No. It downloads files and albums from the URLs you provide, and saves them in a
 
 This isn't uncommon. Websites change how they work, and gallery-dl needs to be manually updated to keep on top of those changes. 
 
-1. For starters, you should upgrade to make sure you are running the latest version. You can do this with `pip -U gallery-dl`, a `git fetch`, or your distribution's upgrade mechanism. 
+1. For starters, you should upgrade to make sure you are running the latest version. You can do this with `gallery-dl -U`, `pip -U gallery-dl`, a `git fetch`, or your distribution's upgrade mechanism. 
 
 2. Run *gallery-dl* with a `-v` option for verbose output. Read the logs and see if there's an explanation. Many times a website will have an outage, or may block your IP address. Sorry, there's not much we can do if their website is down or you can't get to it. 
 
