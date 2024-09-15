@@ -3,6 +3,7 @@ gallery-dl has the ability to support any site that fits into one of its basic c
 * gelbooru_v01
 * gelbooru_v02
 * moebooru
+* lynxchan
 * philomena
 * foolfuuka
 * foolslide
