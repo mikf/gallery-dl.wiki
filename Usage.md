@@ -39,3 +39,9 @@ If a site's address is nonstandard for its extractor, you can prefix the URL wit
 >```
 >gallery-dl "tumblr:https://sometumblrblog.example"
 >```
+
+To tunnel through a SOCKS proxy, use the --proxy command, and a SOCKS schema-formatted address:
+
+>```
+>gallery-dl --proxy socks5h://192.168.1.1:5555 
+>```
