@@ -6,7 +6,7 @@ Most users do not need to build *gallery-dl* and can [download the builds](https
 
 ## Running
 
-To run youtube-dl as a developer, you don't need to build anything either. Simply execute
+To run gallery_dl as a developer, you don't need to build anything either. Simply execute
 
 >```bash
 > python -m gallery_dl <url>
