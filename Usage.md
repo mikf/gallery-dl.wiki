@@ -51,3 +51,9 @@ To tunnel through a SOCKS proxy, use the --proxy command, and a SOCKS schema-for
 >```
 >gallery-dl --proxy socks5h://192.168.1.1:5555 
 >```
+
+To exclude specific filetypes, you can filter extensions. For example, if youw ant to download everything except images, you would use:
+
+>```
+>gallery-dl --filter "extension not in ('jpg', 'png', 'bmp')" "https://samplewebsite.com/"
+>```
