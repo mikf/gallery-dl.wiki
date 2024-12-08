@@ -27,6 +27,12 @@ Filter manga chapters by chapter number and language:
 >gallery-dl --chapter-filter "10 <= chapter < 20" -o "lang=fr" "https://mangadex.org/title/59793dd0-a2d8-41a2-9758-8197287a8539"
 >```
 
+Gallery-DL can keep track of the websites you download from, to save you from having to download this in the future. ths is known as "archive" mode, and must be enabled in your options:
+
+>```
+>gallery-dl "https://website.com" --download-archive archive.sqlite3
+>```
+
 Search a remote resource for URLs and download images from them:
 (URLs for which no extractor can be found will be silently ignored)
 
