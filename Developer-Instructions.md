@@ -74,4 +74,5 @@ You may want to add some logging to your script. Here is an example of how to do
 Previous discussions on this topic:
 - [**Document how to use as library** #642](https://github.com/mikf/gallery-dl/issues/642)
 - [**Using gallery-dl in a script, with options?** #1400](https://github.com/mikf/gallery-dl/issues/1400)
+- [**Setting custom log handler when using gallery_dl as import** #4023](https://github.com/mikf/gallery-dl/issues/4023)
 - [**Using arguments when running gallery-dl in python** #5521](https://github.com/mikf/gallery-dl/issues/5521)
