@@ -76,3 +76,4 @@ Previous discussions on this topic:
 - [**Using gallery-dl in a script, with options?** #1400](https://github.com/mikf/gallery-dl/issues/1400)
 - [**Setting custom log handler when using gallery_dl as import** #4023](https://github.com/mikf/gallery-dl/issues/4023)
 - [**Using arguments when running gallery-dl in python** #5521](https://github.com/mikf/gallery-dl/issues/5521)
+- [**Save downloaded media in memory via Python API** #6932](https://github.com/mikf/gallery-dl/issues/6932)
