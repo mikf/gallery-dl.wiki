@@ -15,9 +15,7 @@
 
 ### Overview
 
-The web scraping framework is designed to efficiently download media (primarily images and videos) from various websites. It follows a modular architecture where each website has its own specialized "extractor" component that understands the website's structure and can locate downloadable content from a given URL.
-
-![Architecture Diagram](https://placeholder-image.com/framework-architecture.png)
+Gallery-dl is designed to efficiently download media (primarily images and videos) from various websites. It follows a modular architecture where each website has its own specialized "extractor" component that understands the website's structure and can locate downloadable content from a given URL.
 
 ### Key Components
 
