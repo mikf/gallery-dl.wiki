@@ -17,3 +17,4 @@ FAQs
   
 Developer Instructions
 - [Developer Instructions](https://github.com/mikf/gallery-dl/wiki/Developer-Instructions)
+- [Creating your own Extractor](https://github.com/mikf/gallery-dl/wiki/Developing-Extractors)
