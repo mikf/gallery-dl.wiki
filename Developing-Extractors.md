@@ -462,20 +462,15 @@ class CatboxFileExtractor(Extractor):
 The framework includes a test system to validate extractor functionality:
 
 ```python
-# test/extract.py
-def test_extractor(extractor):
-    # Prepare a test URL for your extractor
-    url = "https://example.com/gallery/123"
-    
-    # Instantiate your extractor
-    extr = extractor.from_url(url)
-    
-    # Check if URL was recognized
-    assert extr is not None, f"URL '{url}' not recognized"
-    
-    # Test extracting items
-    for message in extr:
-        print(message)
+# test/results/imagex.py
+# Import your extractor:
+from gallery_dl.extractor import imagex
+
+# Create test cases and assert the outcome of that test. 
+{
+    "#url"     : "https://www.imagex.com/image/testimage2239",
+     "#id"     : "testimage2239"
+},
 ```
 
 ### Common Issues and Solutions
