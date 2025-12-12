@@ -62,6 +62,29 @@ You can also specify a cookies.txt file with the `--cookies` command-line option
 > gallery-dl --cookies-from-browser firefox "URL"
 >```
 
+
+## User-Agent Strings
+
+Some sites verify you by ensuring your cookies align with your user-agent string. This means that whatever browser you use to connect and get your cookies must align to your configuration for *gallery-dl*. This also means you need to keep your user-agent string updated when your browser updates. 
+
+Doing this is easy - use whatever browser you use to extract your Cookies and do an internet search for "what is my user agent string". Some search engines will give it to you immediately, others you'll need to go to a site like https://whatmyuseragent.com/ or https://www.whatismybrowser.com/detect/what-is-my-user-agent/
+
+Then copy your entire user-agent string to your gallery-dl.conf file. 
+
+`"user-agent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:145.0) Gecko/20100101 Firefox/145.0",
+`
+
+If you use the sample config, there's already a line in the "extractor" section for this. If you use different browsers for different sites, you can also set a different user agent for each extractor. 
+
+```
+        "kemonoparty":
+        {
+            "cookies":["firefox", "Private"],
+            "user-agent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:145.0) Gecko/20100101 Firefox/145.0"
+        },
+```
+
+
 ## OAuth
 
 *gallery-dl* supports user authentication via [OAuth](https://en.wikipedia.org/wiki/OAuth) for some extractors. This is necessary for `pixiv` and optional for `deviantart`, `flickr`, `reddit`, `smugmug`, `tumblr`, and `mastodon` instances.
