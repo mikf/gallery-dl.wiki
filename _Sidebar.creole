@@ -1,4 +1,4 @@
-[Wiki Home](https://github.com/mikf/gallery-dl/wiki)  
+* * [Wiki Home](https://github.com/mikf/gallery-dl/wiki)  
 
 Documentation
 - [Dependencies](https://github.com/mikf/gallery-dl/wiki/Dependencies)
